@@ -12,7 +12,7 @@ diagrams: https://www.draw.io/#G1kn_Hb1zj5LCk3W3yfrbO6xF8Og5qsN9T
 
 Client Server Architecture: https://www.cs.bgu.ac.il/~spl191/index.php?page=Communication-overview
 1-J2SE (Java 1.4)
-	+ server
+	+ * * server
 		+ DAO
 		+ Business Object
 		+ Facade
