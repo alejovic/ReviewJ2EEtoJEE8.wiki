@@ -1,5 +1,6 @@
 "# ReviewJ2EE-JEE8" 
 
+diagrams: https://www.draw.io/#G1kn_Hb1zj5LCk3W3yfrbO6xF8Og5qsN9T
 
 1. Registrar usuario
 2. Login Usuario
